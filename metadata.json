@@ -1,0 +1,6 @@
+{
+  "name": "SmartNest 3D",
+  "description": "Intelligent Smart Home Energy Management simulator using Mamdani Fuzzy Logic, Genetic Algorithm schedule optimization, solar/battery physics, and interactive 3D rooms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
